@@ -1,14 +1,14 @@
 {
   "new_base": "94337954f5f6d1119993e8a507bbb09644137471",
   "new_skip": 0,
-  "old_index": 32400,
+  "old_index": 33062,
   "new_cap_used": false,
-  "run_id": "46694311711",
-  "old_name": "crates/rbitcoin-store/src/sp_tweaks.rs:536:9: replace SpTweaksTable::get_eligible_range -> Result<Option<Vec<Vec<(u32, [u8; 33])>>>, StoreError> with Ok(Some(vec![vec![(0, [0; 33])]]))",
+  "run_id": "46981680386",
+  "old_name": "crates/rbitcoin-store/src/spend_page_log.rs:2072:5: replace clears_by_page -> HashMap<u64, Vec<(u16, [u8; SLOT])>> with HashMap::from_iter([(0, vec![])])",
   "new_len": 0,
   "new_remaining": 0,
   "completed_new": 0,
-  "completed_old": 977,
+  "completed_old": 662,
   "old_len": 36863,
-  "old_remaining": 35886
+  "old_remaining": 36201
 }
