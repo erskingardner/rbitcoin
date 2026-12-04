@@ -1,14 +1,14 @@
 {
   "new_base": "94337954f5f6d1119993e8a507bbb09644137471",
   "new_skip": 0,
-  "old_index": 33840,
+  "old_index": 34573,
   "new_cap_used": false,
-  "run_id": "46981680386",
-  "old_name": "crates/rbitcoin-store/src/store_secret.rs:37:9: replace <impl std::fmt::Debug for StoreSecret>::fmt -> std::fmt::Result with Ok(Default::default())",
+  "run_id": "47244174690",
+  "old_name": "crates/rbitcoin-store/src/tx_table/mod.rs:1964:23: replace || with && in TxTable::body_ranges",
   "new_len": 0,
   "new_remaining": 0,
   "completed_new": 0,
-  "completed_old": 778,
+  "completed_old": 733,
   "old_len": 36863,
-  "old_remaining": 36085
+  "old_remaining": 36130
 }
