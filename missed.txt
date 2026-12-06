@@ -4300,3 +4300,153 @@ MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:672:10: replace += with *=
 MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:730:18: replace < with <= in read_inline_prevout in 3s build + 5s test
 MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:742:13: replace > with == in read_inline_prevout in 3s build + 5s test
 MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:742:13: replace > with >= in read_inline_prevout in 3s build + 6s test
+# 47627082066 1 94337954f5f6d1119993e8a507bbb09644137471
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:796:12: replace > with >= in pack_spent_field in 10s build + 81s test
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:799:29: replace | with ^ in pack_spent_field in 9s build + 80s test
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:823:18: replace < with > in decode_spent_slot in 10s build + 81s test
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:891:12: delete ! in SpentBodyImage::from_pairs in 11s build + 80s test
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:1023:26: replace += with *= in txout_first_page_covers_need in 10s build + 81s test
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:1026:32: replace < with <= in txout_first_page_covers_need in 11s build + 81s test
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:1030:14: replace || with && in txout_first_page_covers_need in 10s build + 80s test
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:1030:24: replace == with != in txout_first_page_covers_need in 10s build + 81s test
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:1041:13: replace += with -= in scan_seqsigwit_prevouts in 10s build + 81s test
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:1041:13: replace += with *= in scan_seqsigwit_prevouts in 10s build + 81s test
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:1098:28: replace < with == in scan_packed_p2tr_outs in 10s build + 81s test
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:1098:28: replace < with <= in scan_packed_p2tr_outs in 10s build + 81s test
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:1098:22: replace - with + in scan_packed_p2tr_outs in 11s build + 81s test
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:1106:57: replace && with || in scan_packed_p2tr_outs in 12s build + 81s test
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:1142:29: replace || with && in visit_packed_scripts in 11s build + 81s test
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:1142:48: replace < with == in visit_packed_scripts in 10s build + 80s test
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:1142:48: replace < with <= in visit_packed_scripts in 11s build + 81s test
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:1142:42: replace - with + in visit_packed_scripts in 10s build + 81s test
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:1142:42: replace - with / in visit_packed_scripts in 11s build + 81s test
+MISSED   crates/rbitcoin-store/src/tx_table/packed.rs:1259:8: delete ! in decode_packed_outs in 95s build + 81s test
+MISSED   crates/rbitcoin-store/src/tx_table/pending_head.rs:29:9: replace PendingHeadInserts::is_empty -> bool with true in 9s build + 80s test
+MISSED   crates/rbitcoin-store/src/tx_table/pending_head.rs:29:9: replace PendingHeadInserts::is_empty -> bool with false in 10s build + 80s test
+MISSED   crates/rbitcoin-store/src/tx_table/pending_head.rs:29:20: replace == with != in PendingHeadInserts::is_empty in 10s build + 80s test
+MISSED   crates/rbitcoin-sv2/src/lib.rs:74:67: replace * with + in 2s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/lib.rs:74:67: replace * with / in 2s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/lib.rs:74:62: replace * with + in 2s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/lib.rs:143:9: replace Sv2TpHandle::shutdown with () in 4s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/lib.rs:177:27: replace > with >= in run_sv2_tp in 4s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/lib.rs:183:46: replace > with >= in run_sv2_tp in 3s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/lib.rs:283:26: delete ! in run_sv2_tp in 3s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/session.rs:144:54: replace > with == in Templates::retire in 3s build + 20s test
+MISSED   crates/rbitcoin-sv2/src/session.rs:144:54: replace > with >= in Templates::retire in 3s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/session.rs:182:49: replace || with && in serve in 3s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/session.rs:264:63: replace + with - in Session::run in 2s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/session.rs:337:25: replace || with && in Session::on_frame in 2s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/session.rs:346:48: replace > with == in Session::on_frame in 3s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/session.rs:346:48: replace > with >= in Session::on_frame in 2s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/session.rs:471:16: delete ! in Session::build in 2s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/session.rs:498:39: replace + with - in Session::send in 2s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/session.rs:599:13: replace || with && in Session::on_submit_solution in 2s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/session.rs:598:42: replace < with == in Session::on_submit_solution in 2s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/session.rs:598:42: replace < with > in Session::on_submit_solution in 2s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/session.rs:598:42: replace < with <= in Session::on_submit_solution in 2s build + 20s test
+MISSED   crates/rbitcoin-sv2/src/session.rs:599:46: replace > with == in Session::on_submit_solution in 2s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/session.rs:599:46: replace > with < in Session::on_submit_solution in 2s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/session.rs:599:46: replace > with >= in Session::on_submit_solution in 2s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/template.rs:278:39: delete ! in TemplateFlight::gate in 73s build + 20s test
+MISSED   crates/rbitcoin-sv2/src/template.rs:279:58: replace > with == in TemplateFlight::gate in 2s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/template.rs:279:58: replace > with < in TemplateFlight::gate in 2s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/template.rs:279:58: replace > with >= in TemplateFlight::gate in 2s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/testutil.rs:44:20: replace > with == in TpClient::connect_recv_buffer in 75s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/testutil.rs:44:20: replace > with >= in TpClient::connect_recv_buffer in 3s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/transport.rs:25:46: replace + with * in 76s build + 19s test
+MISSED   crates/rbitcoin-sv2/src/transport.rs:25:42: replace + with * in 2s build + 19s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:74:9: replace && with || in plain_regtest in 1s build + 15s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:73:9: replace && with || in plain_regtest in 1s build + 15s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:72:9: replace && with || in plain_regtest in 1s build + 16s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:71:9: replace && with || in plain_regtest in 2s build + 15s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:70:9: replace && with || in plain_regtest in 1s build + 15s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:69:9: replace && with || in plain_regtest in 1s build + 15s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:68:9: replace && with || in plain_regtest in 1s build + 15s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:67:9: replace && with || in plain_regtest in 1s build + 15s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:66:9: replace && with || in plain_regtest in 1s build + 15s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:65:9: replace && with || in plain_regtest in 1s build + 15s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:64:20: replace == with != in plain_regtest in 1s build + 16s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:65:32: replace == with != in plain_regtest in 1s build + 16s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:66:29: replace == with != in plain_regtest in 2s build + 16s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:69:32: replace == with != in plain_regtest in 2s build + 16s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:70:35: replace == with != in plain_regtest in 1s build + 15s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:71:46: replace == with != in plain_regtest in 1s build + 15s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:72:40: replace == with != in plain_regtest in 1s build + 15s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:73:49: replace == with != in plain_regtest in 1s build + 16s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:74:52: replace == with != in plain_regtest in 1s build + 15s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:97:31: replace || with && in open_mature_regtest_with_spend in 1s build + 15s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:97:8: delete ! in open_mature_regtest_with_spend in 1s build + 15s test
+MISSED   crates/rbitcoin-test/src/chain_fixture.rs:148:52: replace + with - in mine_mature_regtest_with_spend in 1s build + 16s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:26:5: replace require_env -> OverlayEnv with Default::default() in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:42:5: replace req -> String with String::new() in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:42:5: replace req -> String with "xyzzy".into() in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:47:5: replace req_addr -> SocketAddr with Default::default() in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:51:5: replace ephemeral_addr -> SocketAddr with Default::default() in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:58:5: replace write_rpc_token with () in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:68:5: replace base_node -> NodeConfig with Default::default() in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:85:9: replace NodeProc::stop with () in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:98:9: replace <impl Drop for NodeProc>::drop with () in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:108:5: replace spawn_node -> NodeProc with Default::default() in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:112:35: replace + with - in spawn_node in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:112:35: replace + with * in spawn_node in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:135:27: replace >= with < in spawn_node in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:143:5: replace jsonrpc -> Value with Default::default() in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:148:5: replace jsonrpc_try -> Result<Value, String> with Ok(Default::default()) in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:160:5: replace wait_jsonrpc -> Value with Default::default() in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:160:35: replace + with - in wait_jsonrpc in 0s build + 16s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:160:35: replace + with * in wait_jsonrpc in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:163:22: replace match guard ok(&v) with true in wait_jsonrpc in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:163:22: replace match guard ok(&v) with false in wait_jsonrpc in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:167:27: replace >= with < in wait_jsonrpc in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:175:5: replace localaddresses -> &[Value] with Vec::leak(Vec::new()) in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:175:5: replace localaddresses -> &[Value] with Vec::leak(vec![Default::default()]) in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:181:5: replace onion_host -> Option<&str> with None in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:181:5: replace onion_host -> Option<&str> with Some("") in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:181:5: replace onion_host -> Option<&str> with Some("xyzzy") in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:185:5: replace wait_p2p_onion -> (String, u16) with (String::new(), 0) in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:185:5: replace wait_p2p_onion -> (String, u16) with (String::new(), 1) in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:185:5: replace wait_p2p_onion -> (String, u16) with ("xyzzy".into(), 0) in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:185:5: replace wait_p2p_onion -> (String, u16) with ("xyzzy".into(), 1) in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:188:46: replace && with || in wait_p2p_onion in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:188:59: replace == with != in wait_p2p_onion in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:193:28: replace == with != in wait_p2p_onion in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:203:5: replace wait_socks_onion with () in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:203:35: replace + with - in wait_socks_onion in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:203:35: replace + with * in wait_socks_onion in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:209:35: replace >= with < in wait_socks_onion in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:221:5: replace wait_i2p_stream with () in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:221:35: replace + with - in wait_i2p_stream in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:221:35: replace + with * in wait_i2p_stream in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:226:35: replace >= with < in wait_i2p_stream in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:237:35: replace >= with < in wait_i2p_stream in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:247:5: replace wait_onion_port -> String with String::new() in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:247:5: replace wait_onion_port -> String with "xyzzy".into() in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:250:46: replace && with || in wait_onion_port in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:250:59: replace == with != in wait_onion_port in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:254:38: replace && with || in wait_onion_port in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:254:53: replace == with != in wait_onion_port in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:262:5: replace wait_peer_network -> Value with Default::default() in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:265:64: replace && with || in wait_peer_network in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:265:37: replace && with || in wait_peer_network in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:265:30: replace == with != in wait_peer_network in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:265:53: replace == with != in wait_peer_network in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:265:87: replace != with == in wait_peer_network in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:265:90: delete - in wait_peer_network in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:275:5: replace socks_http_get -> (u16, String) with (0, String::new()) in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:275:5: replace socks_http_get -> (u16, String) with (0, "xyzzy".into()) in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:275:5: replace socks_http_get -> (u16, String) with (1, String::new()) in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:275:5: replace socks_http_get -> (u16, String) with (1, "xyzzy".into()) in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:306:5: replace socks_electrum_rpc -> Value with Default::default() in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:313:9: replace + with - in socks_electrum_rpc in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:313:9: replace + with * in socks_electrum_rpc in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:325:5: replace wait_file -> String with String::new() in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:325:5: replace wait_file -> String with "xyzzy".into() in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:325:35: replace + with - in wait_file in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:325:35: replace + with * in wait_file in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:329:16: delete ! in wait_file in 0s build + 15s test
+MISSED   crates/rbitcoin-test/src/overlay.rs:333:27: replace >= with < in wait_file in 0s build + 15s test
+MISSED   crates/rbitcoin-cli/src/lib.rs:474:28: replace < with == in retry_connect in 89s build + 15s test
+MISSED   crates/rbitcoin-cli/src/lib.rs:474:28: replace < with > in retry_connect in 2s build + 15s test
+MISSED   crates/rbitcoin-cli/src/lib.rs:474:28: replace < with <= in retry_connect in 2s build + 16s test
+MISSED   crates/rbitcoin-cli/src/lib.rs:474:24: replace + with * in retry_connect in 2s build + 15s test
+MISSED   crates/rbitcoin-cli/src/lib.rs:750:27: replace < with <= in format_getinfo in 2s build + 16s test
