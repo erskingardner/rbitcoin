@@ -4450,3 +4450,31 @@ MISSED   crates/rbitcoin-cli/src/lib.rs:474:28: replace < with > in retry_connec
 MISSED   crates/rbitcoin-cli/src/lib.rs:474:28: replace < with <= in retry_connect in 2s build + 16s test
 MISSED   crates/rbitcoin-cli/src/lib.rs:474:24: replace + with * in retry_connect in 2s build + 15s test
 MISSED   crates/rbitcoin-cli/src/lib.rs:750:27: replace < with <= in format_getinfo in 2s build + 16s test
+# 47627082066 2 94337954f5f6d1119993e8a507bbb09644137471
+MISSED   crates/rbitcoin-consensus/src/sync.rs:37:5: replace lock -> loom::sync::MutexGuard<'_, T> with MutexGuard::new() in 125s build + 93s test
+MISSED   crates/rbitcoin-consensus/src/sync.rs:37:5: replace lock -> loom::sync::MutexGuard<'_, T> with MutexGuard::from_iter([Default::default()]) in 9s build + 93s test
+MISSED   crates/rbitcoin-consensus/src/sync.rs:37:5: replace lock -> loom::sync::MutexGuard<'_, T> with MutexGuard::new(Default::default()) in 10s build + 92s test
+MISSED   crates/rbitcoin-consensus/src/sync.rs:37:5: replace lock -> loom::sync::MutexGuard<'_, T> with MutexGuard::from(Default::default()) in 10s build + 93s test
+MISSED   crates/rbitcoin-consensus/src/sync.rs:44:5: replace lock -> shuttle::sync::MutexGuard<'_, T> with MutexGuard::new() in 10s build + 92s test
+MISSED   crates/rbitcoin-consensus/src/sync.rs:44:5: replace lock -> shuttle::sync::MutexGuard<'_, T> with MutexGuard::from_iter([Default::default()]) in 9s build + 91s test
+MISSED   crates/rbitcoin-consensus/src/sync.rs:44:5: replace lock -> shuttle::sync::MutexGuard<'_, T> with MutexGuard::new(Default::default()) in 9s build + 93s test
+MISSED   crates/rbitcoin-consensus/src/sync.rs:44:5: replace lock -> shuttle::sync::MutexGuard<'_, T> with MutexGuard::from(Default::default()) in 10s build + 92s test
+MISSED   crates/rbitcoin-consensus/src/script/interpreter.rs:829:45: replace - with / in eval_script in 121s build + 93s test
+MISSED   crates/rbitcoin-consensus/src/script/interpreter.rs:1424:11: replace += with *= in instruction_end in 124s build + 93s test
+MISSED   crates/rbitcoin-consensus/src/script/interpreter.rs:1509:19: replace match guard ctx.const_scriptcode with true in ecdsa_sig_matches in 9s build + 93s test
+MISSED   crates/rbitcoin-consensus/src/script/interpreter.rs:1616:29: replace > with == in sighash_for_script in 1s build + 0s test
+MISSED   crates/rbitcoin-consensus/src/script/interpreter.rs:1616:29: replace > with >= in sighash_for_script in 10s build + 92s test
+MISSED   crates/rbitcoin-consensus/src/script/p2pkh.rs:88:24: replace && with || in sighash_script_code in 121s build + 92s test
+MISSED   crates/rbitcoin-consensus/src/script/p2pkh.rs:88:18: replace == with != in sighash_script_code in 10s build + 92s test
+MISSED   crates/rbitcoin-consensus/src/script/p2pkh.rs:88:31: replace == with != in sighash_script_code in 10s build + 93s test
+MISSED   crates/rbitcoin-electrum/src/json_cpu.rs:57:22: replace > with == in walk in 97s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1851:39: replace + with - in run_sp_scan in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1851:39: replace + with * in run_sp_scan in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1851:27: replace - with + in run_sp_scan in 3s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1851:75: replace + with * in run_sp_scan in 3s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1851:62: replace - with + in run_sp_scan in 2s build + 4s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1861:20: replace + with - in run_sp_scan in 2s build + 4s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1861:20: replace + with * in run_sp_scan in 2s build + 4s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1900:61: replace >= with < in write_sp_scan_step in 2s build + 4s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1920:15: replace > with >= in write_sp_scan_step in 2s build + 4s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1921:71: replace + with * in write_sp_scan_step in 2s build + 4s test

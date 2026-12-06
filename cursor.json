@@ -1,14 +1,14 @@
 {
   "new_base": "94337954f5f6d1119993e8a507bbb09644137471",
   "new_skip": 0,
-  "old_index": 643,
+  "old_index": 2898,
   "new_cap_used": false,
   "run_id": "47627082066",
-  "old_name": "crates/rbitcoin-consensus/src/header.rs:375:11: replace -= with /= in min_diff_bits",
+  "old_name": "crates/rbitcoin-electrum/src/server.rs:2309:5: replace write_bytes_within -> Result<(), std::io::Error> with Ok(())",
   "new_len": 0,
   "new_remaining": 0,
   "completed_new": 0,
-  "completed_old": 1193,
+  "completed_old": 2255,
   "old_len": 36863,
-  "old_remaining": 35670
+  "old_remaining": 34608
 }
