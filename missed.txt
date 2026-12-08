@@ -4502,3 +4502,30 @@ MISSED   crates/rbitcoin-ibd/src/ibd/assign.rs:626:67: replace - with + in colle
 MISSED   crates/rbitcoin-ibd/src/ibd/assign.rs:626:67: replace - with / in collect_height_band in 4s build + 58s test
 MISSED   crates/rbitcoin-ibd/src/ibd/assign.rs:670:73: replace - with + in rewind_densify_scan_lo in 4s build + 59s test
 MISSED   crates/rbitcoin-ibd/src/ibd/assign.rs:670:73: replace - with / in rewind_densify_scan_lo in 4s build + 58s test
+# 48048747739 1 94337954f5f6d1119993e8a507bbb09644137471
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:98:43: replace -= with += in BodyPresence::unnote in 115s build + 59s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:98:43: replace -= with /= in BodyPresence::unnote in 4s build + 58s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:99:45: replace -= with += in BodyPresence::unnote in 4s build + 59s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:99:45: replace -= with /= in BodyPresence::unnote in 4s build + 58s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:281:34: replace += with *= in BodyPresence::hygiene_retain in 4s build + 58s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:285:32: replace += with -= in BodyPresence::hygiene_retain in 4s build + 58s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:285:32: replace += with *= in BodyPresence::hygiene_retain in 4s build + 58s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:286:34: replace += with *= in BodyPresence::hygiene_retain in 4s build + 58s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:289:47: replace += with *= in BodyPresence::hygiene_retain in 4s build + 58s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:298:22: replace -= with += in BodyPresence::hygiene_retain in 4s build + 58s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:299:22: replace -= with += in BodyPresence::hygiene_retain in 4s build + 58s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:540:33: replace > with >= in ConfirmFeed::clear in 117s build + 58s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:557:25: replace > with >= in ConfirmFeed::clear in 4s build + 59s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1128:5: replace take_lookup_wave_faults -> u64 with 0 in 118s build + 59s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1128:5: replace take_lookup_wave_faults -> u64 with 1 in 4s build + 58s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1456:13: replace < with <= in split_wave_into_load_batches_kind in 4s build + 59s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:21:66: replace * with + in 2s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:25:67: replace * with + in 2s build + 15s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:109:62: replace > with >= in relative_slow_pick in 2s build + 15s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:114:36: replace < with == in relative_slow_pick in 2s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:114:36: replace < with > in relative_slow_pick in 2s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:114:36: replace < with <= in relative_slow_pick in 2s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:115:44: replace && with || in relative_slow_pick in 2s build + 15s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:115:57: replace < with <= in relative_slow_pick in 2s build + 15s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:192:36: replace < with <= in global_first_block_ms in 2s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/dial.rs:285:19: replace || with && in dial_batch in 2s build + 15s test
