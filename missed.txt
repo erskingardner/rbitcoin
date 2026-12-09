@@ -4566,3 +4566,41 @@ MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1210:9: delete field header 
 MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1211:9: delete field times from struct WalkTip expression in cut_back_to in 2s build + 18s test
 MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1212:9: delete field diff from struct WalkTip expression in cut_back_to in 2s build + 18s test
 MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1214:9: delete field milestone_prev from struct WalkTip expression in cut_back_to in 2s build + 18s test
+# 48297443190 1 94337954f5f6d1119993e8a507bbb09644137471
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1209:9: delete field work from struct WalkTip expression in cut_back_to in 5s build + 67s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1210:9: delete field header from struct WalkTip expression in cut_back_to in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1211:9: delete field times from struct WalkTip expression in cut_back_to in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1212:9: delete field diff from struct WalkTip expression in cut_back_to in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1214:9: delete field milestone_prev from struct WalkTip expression in cut_back_to in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1215:9: delete field milestone_header from struct WalkTip expression in cut_back_to in 4s build + 64s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1209:9: delete field work from struct WalkTip expression in cut_back_to in 2s build + 18s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1210:9: delete field header from struct WalkTip expression in cut_back_to in 2s build + 18s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1211:9: delete field times from struct WalkTip expression in cut_back_to in 2s build + 18s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1212:9: delete field diff from struct WalkTip expression in cut_back_to in 2s build + 18s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1214:9: delete field milestone_prev from struct WalkTip expression in cut_back_to in 2s build + 18s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1215:9: delete field milestone_header from struct WalkTip expression in cut_back_to in 2s build + 18s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2285:8: delete ! in judge_refill in 111s build + 67s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1209:9: delete field work from struct WalkTip expression in cut_back_to in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1210:9: delete field header from struct WalkTip expression in cut_back_to in 2s build + 18s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1211:9: delete field times from struct WalkTip expression in cut_back_to in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1212:9: delete field diff from struct WalkTip expression in cut_back_to in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1214:9: delete field milestone_prev from struct WalkTip expression in cut_back_to in 2s build + 18s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1215:9: delete field milestone_header from struct WalkTip expression in cut_back_to in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2520:19: replace == with != in refill_misses_checkpoint in 112s build + 67s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2521:33: replace != with == in refill_misses_checkpoint in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2738:21: replace != with == in remember_milestone in 4s build + 64s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2765:18: delete ! in publish_work in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2773:13: replace != with == in publish_work in 4s build + 64s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2785:8: delete ! in publish_work in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2839:34: replace || with && in forget_milestone_below in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2883:8: delete ! in fresh_mark in 4s build + 64s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2894:32: replace && with || in hold_mark in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2894:18: replace == with != in hold_mark in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2894:43: replace == with != in hold_mark in 6s build + 64s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2912:18: replace == with != in clear_peer_ask in 6s build + 64s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2993:32: replace == with != in expire_header_ask in 4s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3096:8: delete ! in send_getheaders in 4s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3184:56: replace > with >= in arm_header_ask in 4s build + 64s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1209:9: delete field work from struct WalkTip expression in cut_back_to in 2s build + 18s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1210:9: delete field header from struct WalkTip expression in cut_back_to in 2s build + 18s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1211:9: delete field times from struct WalkTip expression in cut_back_to in 2s build + 18s test
