@@ -4778,3 +4778,101 @@ MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:455:69: replace / with % in log
 MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:455:69: replace / with * in log_progress_tick in 4s build + 65s test
 MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:484:30: replace && with || in log_progress_tick in 4s build + 65s test
 MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:484:33: delete ! in log_progress_tick in 2s build + 18s test
+# 48573162880 2 94337954f5f6d1119993e8a507bbb09644137471
+MISSED   crates/rbitcoin-ibd/src/ibd/rate.rs:12:35: replace * with + in 79s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/rate.rs:54:19: replace < with == in PeerRate::sample in 3s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/rate.rs:54:19: replace < with <= in PeerRate::sample in 4s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/rate.rs:60:15: replace < with <= in PeerRate::sample in 4s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/rate.rs:133:22: replace || with && in PeerRate::eviction_bps in 4s build + 54s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:57:41: replace != with == in IbdReorgState::hold_body in 77s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:223:14: replace > with == in our_work_from_lca in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:223:14: replace > with < in our_work_from_lca in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:223:14: replace > with >= in our_work_from_lca in 3s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:295:25: replace || with && in connecting_hashes_heavier_disconnected_n in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:403:32: replace || with && in unplanted_walk_tip in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:424:57: replace || with && in competing_valid_header_tips in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:433:20: replace == with != in competing_valid_header_tips in 3s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:436:12: delete ! in competing_valid_header_tips in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:436:43: replace == with != in competing_valid_header_tips in 3s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:446:25: replace > with == in competing_valid_header_tips in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:446:25: replace > with < in competing_valid_header_tips in 3s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:446:25: replace > with >= in competing_valid_header_tips in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:456:12: delete ! in competing_valid_header_tips in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:459:23: replace >= with < in competing_valid_header_tips in 3s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:483:61: replace || with && in extend_valid_header_tip in 4s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:487:34: replace == with != in extend_valid_header_tip in 4s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:595:25: replace > with >= in prepare_header_rewind in 4s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:596:36: replace > with >= in prepare_header_rewind in 4s build + 54s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:603:14: replace > with >= in prepare_header_rewind in 4s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:703:5: replace rewind_exclusion -> &'static Mutex<()> with Box::leak(Box::new(Mutex::new(()))) in 4s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:722:13: replace == with != in rewind_tip_still in 4s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:124:9: replace InflightReq::holder_ids -> impl Iterator<Item = usize>+'_ with ::std::iter::once(0) in 6s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:441:26: replace && with || in IbdWorkState::record_height in 6s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:467:26: replace && with || in IbdWorkState::try_set_path_slot in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:467:20: replace != with == in IbdWorkState::try_set_path_slot in 4s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:467:59: replace == with != in IbdWorkState::try_set_path_slot in 3s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:494:33: replace > with >= in IbdWorkState::clear_path_above in 4s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:529:28: replace > with >= in IbdWorkState::ordered_bloated in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:562:50: replace || with && in IbdWorkState::hygiene in 3s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:582:37: replace > with >= in IbdWorkState::deep_hygiene in 3s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:587:21: replace || with && in IbdWorkState::deep_hygiene in 3s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:607:22: replace > with >= in IbdWorkState::deep_hygiene in 3s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:616:21: replace || with && in IbdWorkState::deep_hygiene in 3s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:622:21: replace || with && in IbdWorkState::deep_hygiene in 3s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:670:9: replace HeightIndex::is_empty -> bool with true in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:695:27: replace += with -= in HeightIndex::insert in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:712:23: replace -= with += in HeightIndex::remove in 3s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:712:23: replace -= with /= in HeightIndex::remove in 3s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:732:9: replace HeightIndex::values -> impl Iterator<Item =&BlockHash> with ::std::iter::empty() in 4s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:757:31: replace -= with += in HeightIndex::retain in 4s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:777:57: replace > with >= in HeightIndex::retain_outside in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:779:81: replace - with + in HeightIndex::retain_outside in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:779:81: replace - with / in HeightIndex::retain_outside in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:785:26: replace > with == in HeightIndex::retain_outside in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:785:26: replace > with >= in HeightIndex::retain_outside in 3s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:790:29: replace > with >= in HeightIndex::retain_outside in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:793:26: replace - with + in HeightIndex::retain_outside in 3s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:795:24: replace < with <= in HeightIndex::retain_outside in 3s build + 53s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:822:21: replace > with == in HeightIndex::shrink_ends in 5s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/status.rs:131:9: replace LoopSample::assign_ms -> u64 with 1 in 75s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/status.rs:134:9: replace LoopSample::drain_ms -> u64 with 0 in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/status.rs:134:9: replace LoopSample::drain_ms -> u64 with 1 in 3s build + 52s test
+MISSED   crates/rbitcoin-ibd/src/ibd/status.rs:137:9: replace LoopSample::status_scan_ms -> u64 with 0 in 4s build + 53s test
+MISSED   crates/rbitcoin-log/src/lib.rs:140:13: delete match arm "off" | "none" | "0" in Level::parse in 91s build + 75s test
+MISSED   crates/rbitcoin-log/src/lib.rs:165:8: delete ! in capture_logs in 10s build + 75s test
+MISSED   crates/rbitcoin-log/src/lib.rs:255:40: replace - with + in civil_utc in 11s build + 75s test
+MISSED   crates/rbitcoin-log/src/lib.rs:255:40: replace - with / in civil_utc in 10s build + 75s test
+MISSED   crates/rbitcoin-log/src/lib.rs:257:47: replace - with + in civil_utc in 10s build + 75s test
+MISSED   crates/rbitcoin-log/src/lib.rs:257:47: replace - with / in civil_utc in 9s build + 75s test
+MISSED   crates/rbitcoin-log/src/lib.rs:257:33: replace + with - in civil_utc in 10s build + 75s test
+MISSED   crates/rbitcoin-log/src/lib.rs:257:33: replace + with * in civil_utc in 10s build + 75s test
+MISSED   crates/rbitcoin-log/src/lib.rs:309:46: replace < with <= in info_repeated in 12s build + 75s test
+MISSED   crates/rbitcoin-log/src/api_log.rs:129:19: replace && with || in secret_cover_end in 96s build + 75s test
+MISSED   crates/rbitcoin-log/src/api_log.rs:129:13: replace < with <= in secret_cover_end in 9s build + 76s test
+MISSED   crates/rbitcoin-log/src/api_log.rs:129:24: replace < with <= in secret_cover_end in 10s build + 76s test
+MISSED   crates/rbitcoin-log/src/api_log.rs:133:31: replace + with * in secret_cover_end in 11s build + 76s test
+MISSED   crates/rbitcoin-log/src/api_log.rs:137:22: replace > with >= in secret_cover_end in 10s build + 75s test
+MISSED   crates/rbitcoin-log/src/api_log.rs:137:26: replace + with - in secret_cover_end in 10s build + 75s test
+MISSED   crates/rbitcoin-log/src/api_log.rs:147:13: replace && with || in secret_cover_end in 10s build + 76s test
+MISSED   crates/rbitcoin-log/src/api_log.rs:146:13: replace && with || in secret_cover_end in 11s build + 75s test
+MISSED   crates/rbitcoin-log/src/api_log.rs:147:18: replace + with * in secret_cover_end in 10s build + 75s test
+MISSED   crates/rbitcoin-log/src/api_log.rs:151:27: replace + with * in secret_cover_end in 10s build + 75s test
+MISSED   crates/rbitcoin-log/src/api_log.rs:153:15: replace += with *= in secret_cover_end in 11s build + 76s test
+MISSED   crates/rbitcoin-log/src/api_log.rs:184:31: replace + with * in redact_ext_privkeys in 11s build + 76s test
+MISSED   crates/rbitcoin-log/src/api_log.rs:188:22: replace > with >= in redact_ext_privkeys in 11s build + 76s test
+MISSED   crates/rbitcoin-log/src/api_log.rs:208:13: replace < with == in redact_quoted_hex64 in 10s build + 75s test
+MISSED   crates/rbitcoin-log/src/api_log.rs:208:13: replace < with > in redact_quoted_hex64 in 10s build + 75s test
+MISSED   crates/rbitcoin-log/src/api_log.rs:210:23: replace < with <= in redact_quoted_hex64 in 10s build + 74s test
+MISSED   crates/rbitcoin-log/src/api_log.rs:210:18: replace + with * in redact_quoted_hex64 in 9s build + 75s test
+MISSED   crates/rbitcoin-log/src/api_log.rs:215:15: replace += with *= in redact_quoted_hex64 in 10s build + 74s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:87:9: replace UtxoProvider::utxo_view_stamp -> Option<u64> with None in 82s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:87:9: replace UtxoProvider::utxo_view_stamp -> Option<u64> with Some(1) in 8s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:306:7: replace && with || in is_trust_tx_fault in 8s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:548:16: replace > with >= in SiblingEviction::for_package in 8s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:666:9: replace ActiveMempool::take_failed_evictions -> Vec<Txid> with vec![] in 10s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:671:9: replace ActiveMempool::take_undone_replacements -> Vec<Transaction> with vec![] in 11s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:736:23: replace match guard Self::unreadable_sidecar(&e) with true in ActiveMempool::open_with_limit_persist in 8s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:847:44: replace || with && in ActiveMempool::unlink_marked_from in 9s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:907:17: replace > with == in ActiveMempool::note_evicted_feerate in 7s build + 65s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:907:17: replace > with < in ActiveMempool::note_evicted_feerate in 7s build + 66s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:907:17: replace > with >= in ActiveMempool::note_evicted_feerate in 0s build + 0s test
