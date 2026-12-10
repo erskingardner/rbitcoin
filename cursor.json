@@ -1,14 +1,14 @@
 {
   "new_base": "94337954f5f6d1119993e8a507bbb09644137471",
   "new_skip": 0,
-  "old_index": 7070,
+  "old_index": 7591,
   "new_cap_used": false,
-  "run_id": "48297443190",
-  "old_name": "crates/rbitcoin-ibd/src/ibd/peer_chain.rs:64:9: replace PeerChain::note_notfound with ()",
+  "run_id": "48573162880",
+  "old_name": "crates/rbitcoin-ibd/src/ibd/published.rs:24:5: replace spawn_header_thread -> JoinHandle<()> with JoinHandle::new()",
   "new_len": 0,
   "new_remaining": 0,
   "completed_new": 0,
-  "completed_old": 474,
+  "completed_old": 521,
   "old_len": 36863,
-  "old_remaining": 36389
+  "old_remaining": 36342
 }

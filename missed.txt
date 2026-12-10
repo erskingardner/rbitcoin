@@ -4694,3 +4694,87 @@ MISSED   crates/rbitcoin-ibd/src/ibd/path.rs:353:9: replace && with || in walk_s
 MISSED   crates/rbitcoin-ibd/src/ibd/path.rs:352:9: replace && with || in walk_successor_indexed in 4s build + 61s test
 MISSED   crates/rbitcoin-ibd/src/ibd/path.rs:369:13: replace || with && in append_stored_headers in 2s build + 18s test
 MISSED   crates/rbitcoin-ibd/src/ibd/path.rs:368:13: replace || with && in append_stored_headers in 2s build + 18s test
+# 48573162880 1 94337954f5f6d1119993e8a507bbb09644137471
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_chain.rs:64:29: replace >= with < in PeerChain::note_notfound in 115s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_chain.rs:66:60: replace < with == in PeerChain::note_notfound in 4s build + 64s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_chain.rs:66:60: replace < with > in PeerChain::note_notfound in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_chain.rs:66:60: replace < with <= in PeerChain::note_notfound in 4s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_chain.rs:68:29: replace < with <= in PeerChain::note_notfound in 4s build + 67s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_chain.rs:168:17: replace && with || in PeerChain::note_headers in 4s build + 64s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_chain.rs:168:56: replace < with <= in PeerChain::note_headers in 4s build + 64s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_chain.rs:179:56: replace == with != in PeerChain::note_headers in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_chain.rs:184:51: replace <= with > in PeerChain::note_headers in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_chain.rs:211:28: replace || with && in PeerChain::note_headers in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_chain.rs:221:27: replace - with / in PeerChain::note_headers in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_chain.rs:338:19: replace < with <= in PeerChain::left_path_by in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:96:5: replace empty_header_fk_bus -> HeaderFkBus with Default::default() in 118s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:192:5: replace solicit_track -> (Arc<Mutex<HashSet<BlockHash>>>, Arc<AtomicU64>, Arc<AtomicU64>,) with (Arc::new(Mutex::new(HashSet::new())), Arc::new(Default::default()), Arc::new(Default::default())) in 9s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:256:9: replace GetdataWire::written_ms -> u64 with 0 in 5s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:326:17: replace > with >= in rate_in_window in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:329:20: replace > with >= in rate_in_window in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:583:9: replace <impl Drop for PeerSlot>::drop with () in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:597:5: replace wait_past_mono_sentinel with () in 4s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:597:46: replace + with - in wait_past_mono_sentinel in 4s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:620:16: replace > with >= in sample_peer_rates in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:626:17: replace > with >= in sample_peer_rates in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:630:18: replace > with == in sample_peer_rates in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:630:18: replace > with < in sample_peer_rates in 4s build + 64s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:630:18: replace > with >= in sample_peer_rates in 4s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:635:31: replace > with >= in sample_peer_rates in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:669:9: replace <impl Drop for LightDecodes>::drop with () in 5s build + 64s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:678:31: delete ! in LightDecodes::push in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:903:27: replace match guard frame.payload.len() >= 80 with true in IbdReadCtx::on_block in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:978:34: replace match guard is_eof_or_reset(&err) with true in IbdReadCtx::dispatch_err in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:997:12: delete ! in IbdReadCtx::on_invalid_v2 in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/peer_io.rs:1286:17: replace spawn_peer::<impl Drop for PeerIoTasks>::drop with () in 5s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:757:5: replace read_platform_rss -> ProcessRss with Default::default() in 118s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:769:5: replace read_platform_rss -> ProcessRss with Default::default() in 4s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:776:5: replace fill_rss_from_rusage with () in 4s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:786:11: replace == with != in fill_rss_from_rusage in 4s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:787:44: replace / with % in fill_rss_from_rusage in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:787:44: replace / with * in fill_rss_from_rusage in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:852:8: replace / with % in ns_ms in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:852:8: replace / with * in ns_ms in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1168:63: replace * with + in sample in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1168:63: replace * with / in sample in 4s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1316:21: replace > with == in log_sample in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1317:39: replace / with % in log_sample in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1317:39: replace / with * in log_sample in 4s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1318:35: replace / with % in log_sample in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1318:35: replace / with * in log_sample in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1319:50: replace / with % in log_sample in 4s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1319:50: replace / with * in log_sample in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1320:42: replace / with % in log_sample in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1320:42: replace / with * in log_sample in 4s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1321:66: replace || with && in log_sample in 4s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1321:42: replace || with && in log_sample in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1321:25: replace || with && in log_sample in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1321:17: replace >= with < in log_sample in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1321:34: replace >= with < in log_sample in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1321:58: replace >= with < in log_sample in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1321:78: replace >= with < in log_sample in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:131:15: replace > with == in QueuedHashSpan::load in 119s build + 68s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:131:15: replace > with < in QueuedHashSpan::load in 4s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:131:15: replace > with >= in QueuedHashSpan::load in 5s build + 64s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:152:19: replace < with == in QueuedHashSpan::hash_at in 4s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:152:19: replace < with > in QueuedHashSpan::hash_at in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:152:19: replace < with <= in QueuedHashSpan::hash_at in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:152:39: replace > with >= in QueuedHashSpan::hash_at in 4s build + 64s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:320:48: replace && with || in TipRateTracker::push in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:329:33: replace - with + in TipRateTracker::push in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:329:33: replace - with / in TipRateTracker::push in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:329:65: replace / with % in TipRateTracker::push in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:329:65: replace / with * in TipRateTracker::push in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:329:60: replace * with + in TipRateTracker::push in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:329:60: replace * with / in TipRateTracker::push in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:329:36: delete - in TipRateTracker::push in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:331:31: replace * with / in TipRateTracker::push in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:331:54: replace * with / in TipRateTracker::push in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:343:20: replace < with <= in TipRateTracker::eta_rate in 4s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:346:58: replace && with || in TipRateTracker::eta_rate in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:346:64: replace > with >= in TipRateTracker::eta_rate in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:359:35: replace / with * in TipRateTracker::eta_string in 4s build + 66s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:455:69: replace / with % in log_progress_tick in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:455:69: replace / with * in log_progress_tick in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:484:30: replace && with || in log_progress_tick in 4s build + 65s test
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:484:33: delete ! in log_progress_tick in 2s build + 18s test
