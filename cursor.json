@@ -1,14 +1,14 @@
 {
   "new_base": "94337954f5f6d1119993e8a507bbb09644137471",
   "new_skip": 0,
-  "old_index": 8576,
+  "old_index": 10333,
   "new_cap_used": false,
-  "run_id": "48818387473",
-  "old_name": "crates/rbitcoin-mempool/src/accept.rs:1530:20: delete ! in ActiveMempool::finish_commit",
+  "run_id": "48989479220",
+  "old_name": "crates/rbitcoin-net/src/asmap.rs:487:19: replace / with % in pack_le",
   "new_len": 0,
   "new_remaining": 0,
   "completed_new": 0,
-  "completed_old": 985,
+  "completed_old": 1757,
   "old_len": 36863,
-  "old_remaining": 35878
+  "old_remaining": 35106
 }
