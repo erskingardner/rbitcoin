@@ -4924,3 +4924,22 @@ MISSED   crates/rbitcoin-net/src/asmap.rs:59:9: replace AsMap::len -> usize with
 MISSED   crates/rbitcoin-net/src/asmap.rs:63:9: replace AsMap::is_empty -> bool with false in 4s build + 25s test
 MISSED   crates/rbitcoin-net/src/asmap.rs:75:9: replace AsMap::digest_hex8 -> String with String::new() in 8s build + 25s test
 MISSED   crates/rbitcoin-net/src/asmap.rs:75:9: replace AsMap::digest_hex8 -> String with "xyzzy".into() in 4s build + 25s test
+# 48989479220 2 94337954f5f6d1119993e8a507bbb09644137471
+MISSED   crates/rbitcoin-net/src/cache.rs:139:41: replace - with + in BlockCache::push_best in 7s build + 55s test
+MISSED   crates/rbitcoin-net/src/cache.rs:139:41: replace - with / in BlockCache::push_best in 7s build + 55s test
+MISSED   crates/rbitcoin-net/src/chain.rs:151:9: replace HeldBodies::is_empty -> bool with true in 9s build + 56s test
+MISSED   crates/rbitcoin-net/src/chain.rs:151:9: replace HeldBodies::is_empty -> bool with false in 8s build + 55s test
+MISSED   crates/rbitcoin-net/src/chain.rs:430:9: replace HeaderTips::is_empty -> bool with true in 9s build + 55s test
+MISSED   crates/rbitcoin-net/src/chain.rs:430:9: replace HeaderTips::is_empty -> bool with false in 8s build + 56s test
+MISSED   crates/rbitcoin-net/src/chain.rs:918:33: replace | with ^ in ChainHub::note_block_assembled in 8s build + 55s test
+MISSED   crates/rbitcoin-net/src/chain.rs:1056:33: replace || with && in ChainHub::maintain_pool_after_ibd in 8s build + 55s test
+MISSED   crates/rbitcoin-net/src/chain.rs:1503:21: replace || with && in ChainHub::chaintips in 103s build + 55s test
+MISSED   crates/rbitcoin-net/src/chain.rs:1504:24: delete ! in ChainHub::chaintips in 7s build + 54s test
+MISSED   crates/rbitcoin-net/src/chain.rs:2223:62: replace || with && in ChainHub::min_diff_walk_bits in 8s build + 55s test
+MISSED   crates/rbitcoin-net/src/chain.rs:2543:43: replace == with != in ChainHub::mine_paying_block in 5s build + 29s test
+MISSED   crates/rbitcoin-net/src/chain.rs:2615:20: replace > with == in ChainHub::confirm_empty_regtest in 4s build + 30s test
+MISSED   crates/rbitcoin-net/src/chain.rs:2615:20: replace > with >= in ChainHub::confirm_empty_regtest in 5s build + 30s test
+MISSED   crates/rbitcoin-net/src/chain.rs:2647:57: replace - with + in ChainHub::confirm_empty_regtest in 4s build + 29s test
+MISSED   crates/rbitcoin-net/src/chain.rs:2647:57: replace - with / in ChainHub::confirm_empty_regtest in 5s build + 29s test
+MISSED   crates/rbitcoin-net/src/chain.rs:2753:20: replace > with == in ChainHub::generate_paying_async in 6s build + 30s test
+MISSED   crates/rbitcoin-net/src/chain.rs:2753:20: replace > with >= in ChainHub::generate_paying_async in 6s build + 29s test
