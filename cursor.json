@@ -1,14 +1,14 @@
 {
   "new_base": "94337954f5f6d1119993e8a507bbb09644137471",
   "new_skip": 0,
-  "old_index": 10873,
+  "old_index": 11425,
   "new_cap_used": false,
-  "run_id": "48989479220",
-  "old_name": "crates/rbitcoin-net/src/chain.rs:2778:25: replace > with == in ChainHub::generate_paying_async",
+  "run_id": "49118188195",
+  "old_name": "crates/rbitcoin-net/src/codec.rs:555:9: delete match arm \"ping\" in decode_cmd_payload",
   "new_len": 0,
   "new_remaining": 0,
   "completed_new": 0,
-  "completed_old": 540,
+  "completed_old": 552,
   "old_len": 36863,
-  "old_remaining": 36323
+  "old_remaining": 36311
 }

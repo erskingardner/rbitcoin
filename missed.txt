@@ -4943,3 +4943,22 @@ MISSED   crates/rbitcoin-net/src/chain.rs:2647:57: replace - with + in ChainHub:
 MISSED   crates/rbitcoin-net/src/chain.rs:2647:57: replace - with / in ChainHub::confirm_empty_regtest in 5s build + 29s test
 MISSED   crates/rbitcoin-net/src/chain.rs:2753:20: replace > with == in ChainHub::generate_paying_async in 6s build + 30s test
 MISSED   crates/rbitcoin-net/src/chain.rs:2753:20: replace > with >= in ChainHub::generate_paying_async in 6s build + 29s test
+# 49118188195 1 94337954f5f6d1119993e8a507bbb09644137471
+MISSED   crates/rbitcoin-net/src/chain.rs:2778:34: replace == with != in ChainHub::generate_paying_async in 85s build + 49s test
+MISSED   crates/rbitcoin-net/src/chain.rs:3130:28: replace && with || in ChainHub::invalidate_block_inner in 6s build + 49s test
+MISSED   crates/rbitcoin-net/src/chain.rs:3880:12: delete ! in ChainHub::finish_branch_reorg in 8s build + 50s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4163:9: replace ChainHub::wait_tip_stable_for_rpc with () in 7s build + 50s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4670:20: replace < with <= in ChainHub::disconnect_harvest_in_commit in 84s build + 50s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4728:9: replace ChainHub::reset_side_branch_walks with () in 7s build + 50s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4733:9: replace ChainHub::side_branch_walks -> u64 with 1 in 6s build + 50s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4748:9: replace ChainHub::take_min_diff_walk_steps -> u64 with 0 in 6s build + 50s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4748:9: replace ChainHub::take_min_diff_walk_steps -> u64 with 1 in 6s build + 50s test
+MISSED   crates/rbitcoin-net/src/codec.rs:38:52: replace + with * in 4s build + 24s test
+MISSED   crates/rbitcoin-net/src/codec.rs:38:48: replace + with - in 4s build + 24s test
+MISSED   crates/rbitcoin-net/src/codec.rs:38:48: replace + with * in 4s build + 24s test
+MISSED   crates/rbitcoin-net/src/codec.rs:38:43: replace + with * in 4s build + 25s test
+MISSED   crates/rbitcoin-net/src/codec.rs:38:74: replace * with / in 4s build + 25s test
+MISSED   crates/rbitcoin-net/src/codec.rs:85:9: replace FramedMessage::payload_len -> usize with 0 in 4s build + 24s test
+MISSED   crates/rbitcoin-net/src/codec.rs:85:9: replace FramedMessage::payload_len -> usize with 1 in 4s build + 24s test
+MISSED   crates/rbitcoin-net/src/codec.rs:126:29: replace || with && in FramedMessage::block_hash_from_header in 4s build + 24s test
+MISSED   crates/rbitcoin-net/src/codec.rs:126:51: replace < with == in FramedMessage::block_hash_from_header in 4s build + 24s test
