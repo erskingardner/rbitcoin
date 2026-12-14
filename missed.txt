@@ -4995,3 +4995,10 @@ MISSED   crates/rbitcoin-net/src/netaddr.rs:504:30: replace - with + in decode_i
 MISSED   crates/rbitcoin-net/src/netaddr.rs:504:30: replace - with / in decode_i2p_name in 4s build + 28s test
 MISSED   crates/rbitcoin-net/src/netaddr.rs:508:26: replace | with ^ in decode_i2p_name in 4s build + 28s test
 MISSED   crates/rbitcoin-net/src/netaddr.rs:528:16: replace < with <= in strip_onion_suffix in 4s build + 28s test
+# 49315199732 2 94337954f5f6d1119993e8a507bbb09644137471
+MISSED   crates/rbitcoin-net/src/netaddr.rs:580:26: replace | with ^ in b32_encode in 112s build + 55s test
+MISSED   crates/rbitcoin-net/src/netaddr.rs:599:13: delete match arm b'A'..= b'Z' in b32_decode in 7s build + 55s test
+MISSED   crates/rbitcoin-net/src/netaddr.rs:599:30: replace - with + in b32_decode in 7s build + 55s test
+MISSED   crates/rbitcoin-net/src/netaddr.rs:599:30: replace - with / in b32_decode in 7s build + 56s test
+MISSED   crates/rbitcoin-net/src/netaddr.rs:603:26: replace | with ^ in b32_decode in 7s build + 56s test
+MISSED   crates/rbitcoin-net/src/netaddr.rs:614:16: replace || with && in b32_decode in 7s build + 55s test
