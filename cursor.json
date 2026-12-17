@@ -1,14 +1,14 @@
 {
   "new_base": "94337954f5f6d1119993e8a507bbb09644137471",
   "new_skip": 0,
-  "old_index": 14672,
+  "old_index": 15131,
   "new_cap_used": false,
   "run_id": "49994111855",
-  "old_name": "crates/rbitcoin-net/src/peers.rs:3877:48: replace == with != in PeerHub::trust_allows_target",
+  "old_name": "crates/rbitcoin-net/src/seeds.rs:1005:59: replace != with == in AddrMan::load",
   "new_len": 0,
   "new_remaining": 0,
   "completed_new": 0,
-  "completed_old": 200,
+  "completed_old": 459,
   "old_len": 36863,
-  "old_remaining": 36663
+  "old_remaining": 36404
 }
