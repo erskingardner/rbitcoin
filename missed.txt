@@ -5244,3 +5244,17 @@ MISSED   crates/rbitcoin-net/src/peers.rs:2647:9: replace PeerHub::addrfetch_lea
 MISSED   crates/rbitcoin-net/src/peers.rs:2653:9: replace PeerHub::note_dial_parked with () in 3s build + 19s test
 MISSED   crates/rbitcoin-net/src/peers.rs:2659:9: replace PeerHub::dial_parked -> &Notify with Box::leak(Box::new(Default::default())) in 3s build + 19s test
 MISSED   crates/rbitcoin-net/src/peers.rs:2741:41: replace * with + in PeerHub::addr_response_net in 3s build + 19s test
+# 49994111855 1 94337954f5f6d1119993e8a507bbb09644137471
+MISSED   crates/rbitcoin-net/src/peers.rs:2786:43: replace + with * in PeerHub::addr_response_net in 92s build + 46s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2916:26: delete ! in PeerHub::release_cmpct_fill in 7s build + 47s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2936:9: replace PeerHub::is_relay_perm -> bool with false in 6s build + 46s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2964:46: replace || with && in PeerHub::try_start_headers_sync in 6s build + 48s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2970:62: replace < with <= in PeerHub::try_start_headers_sync in 6s build + 47s test
+MISSED   crates/rbitcoin-net/src/peers.rs:2970:67: replace * with + in PeerHub::try_start_headers_sync in 6s build + 47s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3062:42: replace * with + in 6s build + 47s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3062:42: replace * with / in 6s build + 47s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3107:20: replace < with <= in PeerHub::note_rate_strike in 6s build + 46s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3169:9: replace PeerHub::request_all_tx_inv with () in 7s build + 47s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3227:9: replace PeerHub::queue_pings with () in 6s build + 47s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3551:56: replace || with && in PeerHub::queue_feefilter_all in 7s build + 47s test
+MISSED   crates/rbitcoin-net/src/peers.rs:3803:37: replace == with != in PeerHub::socket_still_current in 8s build + 46s test
