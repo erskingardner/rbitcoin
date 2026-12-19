@@ -5377,3 +5377,27 @@ MISSED   crates/rbitcoin-net/src/tx_relay.rs:2639:40: replace && with || in Memp
 MISSED   crates/rbitcoin-net/src/tx_relay.rs:3284:12: delete ! in MempoolHub::admit_with_waiting_spender in 5s build + 45s test
 MISSED   crates/rbitcoin-net/src/tx_relay.rs:3754:17: replace && with || in MempoolHub::note_if_accept_failure in 6s build + 44s test
 MISSED   crates/rbitcoin-net/src/tx_relay.rs:4273:16: delete ! in MempoolHub::admit_with_waiting_spender_work in 6s build + 44s test
+# 50450611078 1 94337954f5f6d1119993e8a507bbb09644137471
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:4991:20: delete ! in MempoolHub::note_accept_failure in 107s build + 54s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:5132:22: replace / with % in MempoolHub::index_accepted_package in 7s build + 54s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:5132:22: replace / with * in MempoolHub::index_accepted_package in 7s build + 55s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:5233:20: replace > with == in MempoolHub::commit_generated_txids in 7s build + 55s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:5358:11: replace + with * in MempoolHub::remove_for_block_spent in 7s build + 55s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:5368:9: replace MempoolHub::orphan_stats -> (usize, u64) with (0, 0) in 8s build + 55s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:5368:9: replace MempoolHub::orphan_stats -> (usize, u64) with (0, 1) in 7s build + 55s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:5408:46: replace && with || in MempoolHub::orphan_write in 8s build + 55s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:5408:49: delete ! in MempoolHub::orphan_write in 7s build + 54s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:5475:13: replace + with * in MempoolHub::schedule_orphan_parents in 7s build + 55s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:5481:25: delete ! in MempoolHub::schedule_orphan_parents in 7s build + 55s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:5839:9: replace MempoolHub::template_prev_waiters -> usize with 1 in 7s build + 54s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:6032:34: replace == with != in MempoolHub::try_cmpct_avail in 110s build + 55s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:6060:47: replace && with || in MempoolHub::try_cmpct_avail in 7s build + 54s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:6230:40: replace && with || in MempoolHub::package_would_exceed_cluster in 8s build + 55s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:7110:25: replace > with == in MempoolHub::push_confirm_memory in 7s build + 55s test
+MISSED   crates/rbitcoin-net/src/tx_relay.rs:7110:25: replace > with >= in MempoolHub::push_confirm_memory in 7s build + 55s test
+MISSED   crates/rbitcoin-net/src/v1.rs:29:34: replace * with + in 115s build + 56s test
+MISSED   crates/rbitcoin-net/src/v1.rs:29:34: replace * with / in 7s build + 55s test
+MISSED   crates/rbitcoin-net/src/v1.rs:147:16: replace > with >= in V1Reader<R>::check_head in 7s build + 55s test
+MISSED   crates/rbitcoin-net/src/v1.rs:172:39: replace < with == in V1Writer<W>::write_contents in 7s build + 55s test
+MISSED   crates/rbitcoin-net/src/v1.rs:172:39: replace < with > in V1Writer<W>::write_contents in 8s build + 56s test
+MISSED   crates/rbitcoin-net/src/v1.rs:172:39: replace < with <= in V1Writer<W>::write_contents in 8s build + 56s test
