@@ -1,14 +1,14 @@
 {
   "new_base": "94337954f5f6d1119993e8a507bbb09644137471",
   "new_skip": 0,
-  "old_index": 16573,
+  "old_index": 17270,
   "new_cap_used": false,
   "run_id": "50450611078",
-  "old_name": "crates/rbitcoin-net/src/v2.rs:84:5: replace system_secs -> u64 with 1",
+  "old_name": "crates/rbitcoin-node/src/config.rs:1022:50: replace > with >= in NodeConfig::connect_matches_trust_peer",
   "new_len": 0,
   "new_remaining": 0,
   "completed_new": 0,
-  "completed_old": 635,
+  "completed_old": 697,
   "old_len": 36863,
-  "old_remaining": 36228
+  "old_remaining": 36166
 }
