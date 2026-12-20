@@ -5678,3 +5678,128 @@ MISSED   crates/rbitcoin-query/src/lib.rs:650:13: delete match arm Some(Some(has
 MISSED   crates/rbitcoin-query/src/lib.rs:669:28: replace && with || in MilestonePath::bind_work_hash in 1s build + 5s test
 MISSED   crates/rbitcoin-query/src/lib.rs:669:48: replace == with != in MilestonePath::bind_work_hash in 1s build + 5s test
 MISSED   crates/rbitcoin-query/src/lib.rs:683:19: replace < with <= in MilestonePath::note in 2s build + 5s test
+# 50587316153 2 94337954f5f6d1119993e8a507bbb09644137471
+MISSED   crates/rbitcoin-query/src/lib.rs:712:19: replace += with *= in MilestonePath::note_below in 119s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:732:16: replace < with <= in MilestonePath::clear_above in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:771:27: replace -= with += in MilestonePath::forget_range in 9s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:771:27: replace -= with /= in MilestonePath::forget_range in 9s build + 82s test
+MISSED   crates/rbitcoin-query/src/lib.rs:778:9: replace MilestonePath::compact with () in 15s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:779:28: replace || with && in MilestonePath::compact in 14s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:779:23: replace == with != in MilestonePath::compact in 9s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:779:42: replace < with == in MilestonePath::compact in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:779:42: replace < with > in MilestonePath::compact in 9s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:779:42: replace < with <= in MilestonePath::compact in 9s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:785:34: replace > with == in MilestonePath::compact in 10s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:785:34: replace > with < in MilestonePath::compact in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:785:34: replace > with >= in MilestonePath::compact in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:809:71: replace * with + in 9s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:809:71: replace * with / in 10s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:809:64: replace * with + in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:809:64: replace * with / in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:832:12: delete ! in Query::open_or_create_layout_checkblocks in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:846:21: replace > with == in Query::open_or_create_layout_checkblocks in 9s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1013:9: replace Query::require_pruned_keep_spills -> Result<(), QueryError> with Ok(()) in 10s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1020:17: replace > with == in Query::require_pruned_keep_spills in 10s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1020:17: replace > with < in Query::require_pruned_keep_spills in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1020:17: replace > with >= in Query::require_pruned_keep_spills in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1070:17: replace > with == in Query::sync_keep_window_files in 9s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1070:17: replace > with >= in Query::sync_keep_window_files in 9s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1141:13: delete match arm Ok(Some((_, rec))) in Query::milestone_header_at in 19s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1199:26: replace || with && in Query::note_milestone_checkpoint_work in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1199:12: delete ! in Query::note_milestone_checkpoint_work in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1199:36: replace >= with < in Query::note_milestone_checkpoint_work in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1244:9: replace Query::ibd_mode -> bool with true in 9s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1244:9: replace Query::ibd_mode -> bool with false in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1429:9: replace Query::persist_pruneheight_clear -> Result<(), QueryError> with Ok(()) in 10s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1436:16: delete ! in Query::persist_pruneheight_clear in 13s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1447:9: replace Query::apply_prune_seqsigwit_tip -> Result<(), QueryError> with Ok(()) in 9s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1466:53: replace < with <= in Query::prune_seqsigwit_below in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1652:32: replace == with != in Query::read_spill_bytes in 116s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1664:29: replace || with && in Query::read_spill_rows in 13s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1664:75: replace <= with > in Query::read_spill_rows in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1678:49: replace && with || in Query::read_spill_rows in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1727:15: replace += with -= in Query::read_spill_row in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1727:15: replace += with *= in Query::read_spill_row in 10s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1807:36: replace || with && in Query::note_seqsigwit_ram_for_confirmed in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1841:16: delete ! in Query::note_seqsigwit_ram_for_confirmed in 10s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1871:33: replace > with == in Query::note_seqsigwit_ram_for_confirmed in 9s build + 85s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1871:33: replace > with >= in Query::note_seqsigwit_ram_for_confirmed in 9s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1871:84: replace > with >= in Query::note_seqsigwit_ram_for_confirmed in 9s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1895:56: replace > with >= in Query::inputs_for_seal in 10s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1909:9: replace Query::seed_recent_seqsigwit_from_store -> Result<(), QueryError> with Ok(()) in 10s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:1945:9: replace Query::drain_and_fence_hi -> Option<u32> with None in 10s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:2279:9: replace Query::tx_index_enabled -> bool with true in 10s build + 85s test
+MISSED   crates/rbitcoin-query/src/lib.rs:2348:49: replace | with ^ in Query::set_lookup_taken_hi in 120s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:2355:43: replace | with ^ in Query::advance_lookup_taken_hi in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:2439:9: replace Query::block_queue_soft_pressure -> bool with true in 9s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:2549:59: replace <= with > in Query::block_queue_dequeue_above in 10s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:2637:45: replace != with == in Query::block_queue_payload_by_hash in 14s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:2774:59: replace < with > in Query::block_queue_drop_resolved_from in 14s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:2778:9: replace Query::block_queue_promoted_count -> usize with 0 in 9s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:2778:9: replace Query::block_queue_promoted_count -> usize with 1 in 9s build + 82s test
+MISSED   crates/rbitcoin-query/src/lib.rs:2845:9: replace Query::published_scripthash_run_count -> usize with 0 in 19s build + 82s test
+MISSED   crates/rbitcoin-query/src/lib.rs:2849:9: replace Query::published_owned_sizes -> ProcessOwnedSizes with Default::default() in 23s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:2903:9: replace Query::fence_tip_height -> Option<u32> with Some(0) in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:2990:42: replace match guard self.prune_seqsigwit() with true in Query::tx_input_at_fk in 9s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:2990:42: replace match guard self.prune_seqsigwit() with false in Query::tx_input_at_fk in 9s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3002:42: replace match guard self.prune_seqsigwit() with true in Query::tx_prevouts_for_fk in 9s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3002:42: replace match guard self.prune_seqsigwit() with false in Query::tx_prevouts_for_fk in 9s build + 84s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3134:9: replace Query::detach_confirm_write with () in 14s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3347:39: replace > with >= in Query::resume_nearest_better_sib in 116s build + 83s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3348:45: replace != with == in Query::resume_nearest_better_sib in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3349:39: replace > with == in Query::resume_nearest_better_sib in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3349:39: replace > with < in Query::resume_nearest_better_sib in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3349:39: replace > with >= in Query::resume_nearest_better_sib in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3350:48: replace != with == in Query::resume_nearest_better_sib in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3351:42: replace && with || in Query::resume_nearest_better_sib in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3351:45: delete ! in Query::resume_nearest_better_sib in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3353:38: replace > with == in Query::resume_nearest_better_sib in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3353:38: replace > with < in Query::resume_nearest_better_sib in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3353:38: replace > with >= in Query::resume_nearest_better_sib in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3414:37: replace != with == in Query::resume_walk_best_kids in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3415:38: replace > with >= in Query::resume_walk_best_kids in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3416:41: replace != with == in Query::resume_walk_best_kids in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3417:35: replace > with == in Query::resume_walk_best_kids in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3417:35: replace > with < in Query::resume_walk_best_kids in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3417:35: replace > with >= in Query::resume_walk_best_kids in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3418:44: replace != with == in Query::resume_walk_best_kids in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3419:38: replace && with || in Query::resume_walk_best_kids in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3419:41: delete ! in Query::resume_walk_best_kids in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3421:34: replace > with == in Query::resume_walk_best_kids in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3421:34: replace > with < in Query::resume_walk_best_kids in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3421:34: replace > with >= in Query::resume_walk_best_kids in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3484:54: replace && with || in Query::resume_subtree_score in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3507:26: replace > with >= in Query::resume_subtree_score in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3507:63: replace && with || in Query::resume_subtree_score in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3507:47: replace == with != in Query::resume_subtree_score in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3507:68: replace > with == in Query::resume_subtree_score in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3507:68: replace > with < in Query::resume_subtree_score in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3507:68: replace > with >= in Query::resume_subtree_score in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3522:9: replace Query::flush_header_archive -> Result<(), QueryError> with Ok(()) in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3543:9: replace Query::flush -> Result<(), QueryError> with Ok(()) in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3543:12: delete ! in Query::flush in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3581:5: replace take_keep_reads -> u64 with 1 in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3594:34: replace * with + in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3594:34: replace * with / in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3594:27: replace * with + in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3594:27: replace * with / in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3595:27: replace * with + in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3595:27: replace * with / in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3596:10: replace >= with < in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3597:23: replace / with % in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3597:23: replace / with * in fmt_byte_size in 2s build + 8s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3598:35: replace / with % in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3598:35: replace / with * in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3598:30: replace * with + in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3598:30: replace * with / in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3598:23: replace % with / in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3598:23: replace % with + in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3600:17: replace >= with < in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3601:23: replace / with % in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3601:23: replace / with * in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3602:35: replace / with % in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3602:35: replace / with * in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3602:30: replace * with + in fmt_byte_size in 2s build + 8s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3602:30: replace * with / in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3602:23: replace % with / in fmt_byte_size in 2s build + 7s test
+MISSED   crates/rbitcoin-query/src/lib.rs:3602:23: replace % with + in fmt_byte_size in 2s build + 7s test
