@@ -6268,3 +6268,132 @@ MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:209:16: replace /= with %= in 
 MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:209:16: replace /= with *= in format_core_double in 1s build + 4s test
 MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:210:13: replace += with -= in format_core_double in 1s build + 4s test
 MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:210:13: replace += with *= in format_core_double in 1s build + 4s test
+# 51267495564 2 94337954f5f6d1119993e8a507bbb09644137471
+MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:459:24: replace < with <= in off_chain_header in 91s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:484:28: replace < with <= in off_chain_header in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:540:23: replace < with <= in fill_mtp_below in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:562:18: replace != with == in median_time_from_wire in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:570:36: replace && with || in median_time_from_wire in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:570:31: replace < with == in median_time_from_wire in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:570:31: replace < with > in median_time_from_wire in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:570:31: replace < with <= in median_time_from_wire in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:570:39: delete ! in median_time_from_wire in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:1186:13: replace != with == in disconnected_block_value in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:1286:24: replace && with || in gettxout in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:1401:35: replace match guard s == BASIC_FILTER_INDEX with true in getindexinfo in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:1513:56: replace == with != in waitforblock in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:1535:56: replace != with == in waitfornewblock in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/descriptor.rs:65:42: replace && with || in p2pk_key in 93s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/descriptor.rs:86:50: replace || with && in bare_multisig in 3s build + 20s test
+MISSED   crates/rbitcoin-rpc/src/methods/descriptor.rs:99:28: replace > with >= in multisig_count in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/descriptor.rs:127:44: replace ^ with | in polymod in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:119:35: replace && with || in submit_fees_json in 92s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:498:13: replace && with || in off_chain_create_height in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:499:61: replace + with * in off_chain_create_height in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:728:58: replace - with + in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:728:58: replace - with / in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:737:22: replace > with == in push_mantissa_digit in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:737:22: replace > with >= in push_mantissa_digit in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:787:18: replace > with == in parse_fixed_point_sat in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:787:18: replace > with >= in parse_fixed_point_sat in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:787:38: replace / with % in parse_fixed_point_sat in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:790:19: replace * with / in parse_fixed_point_sat in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:806:27: replace > with == in parse_fixed_point_sat in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:806:27: replace > with >= in parse_fixed_point_sat in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:942:44: replace != with == in rpc_tx_fee_exceeds_max in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:988:44: replace != with == in package_tx_fee_exceeds_max in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:1065:9: delete match arm Some(Value::Bool(true)) in sendrawtransaction_async in 91s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:1066:9: delete match arm Some(Value::Bool(false)) in sendrawtransaction_async in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:1155:16: delete ! in sendraw_after_accept in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:1292:43: replace || with && in accept_reject_details in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:1583:8: delete ! in testmempoolaccept_package_rows_work in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:2152:23: replace || with && in submitpackage in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:2152:36: replace > with == in submitpackage in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:2152:36: replace > with >= in submitpackage in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:2183:36: replace > with >= in submitpackage_async in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:34:9: replace && with || in allow_local_miner in 92s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:33:17: replace == with != in allow_local_miner in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:38:47: replace == with != in allow_local_miner in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:300:24: replace == with != in generateblock_async in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:543:13: replace || with && in parse_generateblock_output in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:542:13: replace || with && in parse_generateblock_output in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:544:21: replace && with || in parse_generateblock_output in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:679:14: replace > with == in mockscheduler in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:891:9: delete match arm [b'+', b'-', ..] in locale_independent_atoi in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:892:9: delete match arm [b'+', rest @..] in locale_independent_atoi in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:896:9: delete match arm [b'-', rest @..] in locale_independent_atoi in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:911:21: replace match guard negative with true in locale_independent_atoi in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:911:21: replace match guard negative with false in locale_independent_atoi in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1053:15: delete ! in GbtRenderGate::wait_entered in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1063:38: replace && with || in GbtRenderGate::wait_entered in 3s build + 18s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1063:41: delete ! in GbtRenderGate::wait_entered in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1200:59: replace == with != in gbt_render in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1201:41: replace + with * in gbt_render in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1435:22: replace match guard samples == MININGINFO_SAMPLES with false in getmininginfo in 3s build + 18s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1511:29: replace * with + in work_to_f64 in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1511:29: replace * with / in work_to_f64 in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1538:29: replace || with && in network_hash_ps in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1538:25: replace < with > in network_hash_ps in 3s build + 18s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1538:48: replace > with == in network_hash_ps in 3s build + 18s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1538:48: replace > with >= in network_hash_ps in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1555:24: replace + with * in network_hash_ps in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1555:13: replace % with + in network_hash_ps in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1559:15: replace > with >= in network_hash_ps in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1576:29: replace || with && in network_hash_ps in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1580:33: replace - with / in network_hash_ps in 92s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1581:13: replace / with * in network_hash_ps in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1705:17: replace && with || in finish_submit in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1705:20: delete ! in finish_submit in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1706:21: replace && with || in finish_submit in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1865:9: replace || with && in submit_reason_is_mutated in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:1982:36: replace && with || in tx_reject_on_tip in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:2041:62: replace || with && in submit_reject_reason in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:2041:37: replace || with && in submit_reject_reason in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:2044:62: replace || with && in submit_reject_reason in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/mine.rs:2044:34: replace || with && in submit_reject_reason in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/net.rs:160:13: replace & with | in services_names in 93s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/net.rs:160:13: replace & with ^ in services_names in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/net.rs:163:13: replace & with | in services_names in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/net.rs:163:13: replace & with ^ in services_names in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/net.rs:169:13: replace & with | in services_names in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/net.rs:169:13: replace & with ^ in services_names in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/net.rs:261:13: replace > with == in addpeeraddress in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/net.rs:261:13: replace > with >= in addpeeraddress in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/rest.rs:570:8: delete ! in hex_body in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/rest.rs:610:56: replace || with && in rpc_to_rest in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/rest.rs:610:26: replace == with != in rpc_to_rest in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/rest.rs:612:75: replace || with && in rpc_to_rest in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/rest.rs:612:45: replace || with && in rpc_to_rest in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/rest.rs:612:20: replace == with != in rpc_to_rest in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/rest.rs:612:53: replace == with != in rpc_to_rest in 3s build + 19s test
+MISSED   crates/rbitcoin-rpc/src/methods/rest.rs:612:83: replace == with != in rpc_to_rest in 3s build + 19s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:115:14: replace <= with > in note_probe_depth_on_insert in 115s build + 80s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:118:75: replace + with * in note_probe_depth_on_insert in 11s build + 80s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:119:10: replace == with != in note_probe_depth_on_insert in 11s build + 79s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:184:15: replace | with ^ in tag_entry in 10s build + 78s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:212:35: replace & with ^ in h1_in_page in 11s build + 79s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:214:26: replace - with + in h1_in_page in 10s build + 78s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:214:26: replace - with / in h1_in_page in 11s build + 79s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:215:46: replace & with ^ in h1_in_page in 10s build + 79s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:215:60: replace - with + in h1_in_page in 10s build + 79s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:224:24: replace <= with > in h2_in_page in 10s build + 79s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:225:24: replace - with + in h2_in_page in 10s build + 79s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:227:20: replace - with + in h2_in_page in 11s build + 80s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:229:13: replace & with | in h2_in_page in 10s build + 79s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:246:30: replace | with ^ in probe_index in 11s build + 79s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:308:9: replace ProbeCands::is_empty -> bool with true in 11s build + 79s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:308:9: replace ProbeCands::is_empty -> bool with false in 11s build + 79s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:308:20: replace == with != in ProbeCands::is_empty in 10s build + 79s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:314:14: replace < with == in ProbeCands::push in 10s build + 79s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:314:14: replace < with > in ProbeCands::push in 11s build + 79s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:332:35: replace && with || in <impl PartialEq for ProbeCands>::eq in 11s build + 78s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:332:20: replace == with != in <impl PartialEq for ProbeCands>::eq in 10s build + 79s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:651:9: replace AddressHead::map_bytes -> u64 with 0 in 10s build + 78s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:651:9: replace AddressHead::map_bytes -> u64 with 1 in 11s build + 77s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:740:9: replace AddressHead::strip_tags_for_test -> Result<(), StoreError> with Ok(()) in 112s build + 75s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:743:20: replace != with == in AddressHead::strip_tags_for_test in 24s build + 77s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:759:51: replace != with == in AddressHead::dump_page_hop in 3s build + 5s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:782:27: replace + with * in AddressHead::insert_many_in_place in 3s build + 5s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:783:21: replace < with > in AddressHead::insert_many_in_place in 3s build + 5s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:812:9: replace AddressHead::flush -> Result<(), StoreError> with Ok(()) in 3s build + 5s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:816:9: replace AddressHead::flush_async -> Result<(), StoreError> with Ok(()) in 3s build + 5s test
