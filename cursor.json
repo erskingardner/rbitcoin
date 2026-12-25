@@ -1,14 +1,14 @@
 {
   "new_base": "94337954f5f6d1119993e8a507bbb09644137471",
   "new_skip": 0,
-  "old_index": 26430,
+  "old_index": 27176,
   "new_cap_used": false,
-  "run_id": "51529838372",
-  "old_name": "crates/rbitcoin-store/src/block_queue.rs:61:9: replace QueuedBody::charge -> u64 with 0",
+  "run_id": "51744314910",
+  "old_name": "crates/rbitcoin-store/src/chain.rs:466:9: replace StrongTxTable::flush_observing -> Result<(), StoreError> with Ok(())",
   "new_len": 0,
   "new_remaining": 0,
   "completed_new": 0,
-  "completed_old": 753,
+  "completed_old": 746,
   "old_len": 36863,
-  "old_remaining": 36110
+  "old_remaining": 36117
 }
