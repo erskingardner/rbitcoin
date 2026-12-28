@@ -1,14 +1,14 @@
 {
   "new_base": "94337954f5f6d1119993e8a507bbb09644137471",
   "new_skip": 0,
-  "old_index": 29875,
+  "old_index": 30340,
   "new_cap_used": false,
   "run_id": "52248183561",
-  "old_name": "crates/rbitcoin-store/src/io_handle.rs:18:9: replace IoHandle::from_raw_fd -> Self with Default::default()",
+  "old_name": "crates/rbitcoin-store/src/scripthash.rs:870:47: replace - with / in collect_extent_then_tail",
   "new_len": 0,
   "new_remaining": 0,
   "completed_new": 0,
-  "completed_old": 722,
+  "completed_old": 465,
   "old_len": 36863,
-  "old_remaining": 36141
+  "old_remaining": 36398
 }
