@@ -1,14 +1,14 @@
 {
   "new_base": "94337954f5f6d1119993e8a507bbb09644137471",
   "new_skip": 0,
-  "old_index": 35169,
+  "old_index": 35792,
   "new_cap_used": false,
   "run_id": "53108378078",
-  "old_name": "crates/rbitcoin-store/src/txid_body.rs:200:27: replace - with / in TxidBody::get_range",
+  "old_name": "crates/rbitcoin-store/src/var_table.rs:558:19: replace & with | in VarTable::published_meta",
   "new_len": 0,
   "new_remaining": 0,
   "completed_new": 0,
-  "completed_old": 450,
+  "completed_old": 623,
   "old_len": 36863,
-  "old_remaining": 36413
+  "old_remaining": 36240
 }
